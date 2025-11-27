@@ -1,0 +1,42 @@
+{
+    "content-type": "application/vnd.matplotlib.colormap-v1+json",
+    "name": "new cm",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "usage-hints": [
+        "red-green-colorblind-safe",
+        "greyscale-safe",
+        "sequential"
+    ],
+    "colorspace": "sRGB",
+    "domain": "continuous",
+    "colors": "18053f1905401b06411c06421e06431f07442107452208462408462508472709482909492a0a4a2c0a4a2d0b4b2f0b4c300b4c320c4d330c4e350c4e360d4f380d4f390d503b0e513c0e513e0e52400f52410f53430f53440f544610544710554910554a10564c10564e10574f10575110575211585411585611585711595911595b11595c115a5e105a5f105a61105b63105b64105b66105b68105b690f5b6b0f5c6d0f5c6e0f5c700e5c720e5c730d5c750d5c770d5c780c5c7a0c5c7c0b5c7e0b5c7f0a5b810a5b83095b84085b86085b88075a89075a8b065a8d06598e05599005589204589304589503579703569803569a03559b03559d02549e0353a00353a20352a30351a50450a60550a7054fa9064eaa074dac094cad0a4bae0c4ab00d49b10f48b21048b31247b51446b61545b71744b81943b91a42bb1c41bc1e40bd1f3fbe213ebf233dc0243cc1263cc2283bc3293ac42b39c52d38c52e37c63036c73235c83335c93534ca3633cb3832cb3a31cc3b30cd3d30ce3e2fcf402ecf422dd0432cd1452bd2462bd2482ad34929d44b28d44c27d54e27d65026d65125d75324d75423d85622d95722d95921da5a20da5c1fdb5e1edb5f1ddc611ddc621cdd641bdd651ade6719de6818df6a17df6c17e06d16e06f15e07014e17213e17412e17512e27711e27810e27a10e37c0fe37d0ee37f0ee3800de3820de4840de4850de4870de4890de48a0de48c0ee48d0ee48f0fe49110e49311e49412e49613e49815e49916e49b18e49d19e49e1be4a01de3a21fe3a421e3a523e2a726e2a928e2aa2be2ac2de1ae30e1af32e0b135e0b338e0b53bdfb63edfb841deb944debb47debd4addbe4eddc051ddc154ddc358dcc45bdcc65edcc762dcc965dcca68dccb6cdccd6fdcce72dccf76dcd179dcd27ddcd380ddd583ddd686ddd78aded88dded990dfdb93dfdc97dfdd9ae0de9de1dfa0e1e0a3e2e2a6e2e3aae3e4ade4e5b0e5e6b3e5e7b6e6e8b9e7e9bce8eabfe9ebc2eaecc5ebedc8eceecaedf0cdeef1d0eff2d3f0f3d6f1f4d9f2f5dbf3f6def4f7e1f5f8e4f6f9e6f7fae9",
+    "extensions": {
+        "https://matplotlib.org/viscm": {
+            "min_Jp": 10,
+            "max_Jp": 98,
+            "xp": [
+                4.326408221453647,
+                18.72187470800057,
+                30.57696475574511,
+                48.359599827361876,
+                50.899976266164344,
+                -14.514717032997453,
+                -2.8713250218197572
+            ],
+            "yp": [
+                -19.27790681802196,
+                -19.70130289115572,
+                -3.8239501486407477,
+                0.8334066558303448,
+                16.710759398345346,
+                59.68546082141924,
+                4.643971314033934
+            ],
+            "fixed": -1,
+            "filter_k": 100,
+            "cmtype": "linear",
+            "uniform_colorspace": "CAM02-UCS",
+            "spline_method": "Bezier"
+        }
+    }
+}
